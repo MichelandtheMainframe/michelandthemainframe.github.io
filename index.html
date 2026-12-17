@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NEON — Michel &amp; the Mainframe</title>
-<meta name="description" content="NEON, the debut album by Michel &amp; the Mainframe. 19 tracks of dance music made with AI. Out now on all streaming services. New singles: Feel the Hook (Michel's Remix) and Spark in the Grid, out now. Floating Above the Dancefloor, out 6 November.">
+<title>LUX: The Remixes — Michel &amp; the Mainframe</title>
+<meta name="description" content="LUX: The Remixes, the new album by Michel &amp; the Mainframe, is out now: 17 tracks of dance music made with AI. Also out: the GLOW EP, the Ethereal x This is the Rhythm we Came to Save mashup, the debut album NEON and six singles.">
 <link rel="canonical" href="https://michelandthemainframe.com/">
-<meta property="og:title" content="NEON — Michel &amp; the Mainframe">
-<meta property="og:description" content="System online. NEON is out now: 19 tracks of dance music made with AI and zero pretending otherwise.">
-<meta property="og:image" content="https://michelandthemainframe.com/cover.jpg">
+<meta property="og:title" content="LUX: The Remixes — Michel &amp; the Mainframe">
+<meta property="og:description" content="System online. LUX: The Remixes is out now: 17 tracks of dance music made with AI and zero pretending otherwise.">
+<meta property="og:image" content="https://michelandthemainframe.com/lux.jpg">
 <meta property="og:type" content="music.album">
 <meta property="og:url" content="https://michelandthemainframe.com/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://michelandthemainframe.com/cover.jpg">
+<meta name="twitter:image" content="https://michelandthemainframe.com/lux.jpg">
 <meta name="theme-color" content="#050505">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
@@ -111,6 +111,12 @@
   }
   .singles > h2::before { content: "// "; }
   .sgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .sgrid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .chart {
+    display: inline-block; margin: 2px 0 0; padding: 3px 8px; border-radius: 3px;
+    font: 700 11px/1.4 var(--mono); letter-spacing: .12em; text-transform: uppercase;
+    color: var(--bg); background: var(--gold); text-shadow: none;
+  }
   .single {
     display: flex; flex-direction: column; gap: 14px; padding: 16px;
     background: var(--panel); border: 1px solid var(--mint-line); border-radius: 8px;
@@ -135,7 +141,7 @@
   .single .title small { display: block; font-size: .8em; font-weight: 500; color: var(--mint-dim); }
   .single .btn { margin-top: auto; min-height: 44px; padding: 0 14px; font-size: 13px; justify-content: center; }
   @media (max-width: 860px) {
-    .sgrid { grid-template-columns: 1fr; gap: 14px; }
+    .sgrid, .sgrid.two { grid-template-columns: 1fr; gap: 14px; }
     .single { display: grid; grid-template-columns: 116px minmax(0, 1fr); align-items: center; gap: 16px; }
     .single .redacted { font-size: 11px; letter-spacing: .1em; }
     .single .btn { font-size: 12px; letter-spacing: .05em; padding: 0 10px; white-space: nowrap; }
@@ -186,32 +192,69 @@
   <!-- 1. Teaser video (unchanged from the launch page) -->
   <div class="stage">
     <video id="v" src="teaser.mp4" poster="poster.jpg" autoplay muted playsinline preload="auto"
-           aria-label="NEON by Michel &amp; the Mainframe. Teaser video."></video>
+           aria-label="Michel &amp; the Mainframe. Teaser video."></video>
     <a id="skip" class="chip" href="#listen">&gt; LISTEN NOW &darr;</a>
     <button id="sound" class="chip" type="button">&gt; SOUND ON_</button>
   </div>
 
-  <!-- 2. The album -->
+  <!-- 2. The new album -->
   <main class="console" id="listen">
     <div class="wrap">
 
-      <section class="release" aria-label="NEON, the album">
-        <img class="cover" src="cover.jpg" width="1200" height="1200" alt="NEON album cover: a face traced with golden circuitry against a star field.">
+      <section class="release" aria-label="LUX: The Remixes, the new album">
+        <img class="cover" src="lux.jpg" width="1024" height="1024" alt="LUX: The Remixes cover: Zeta Vera in copper and crimson circuitry, the title LUX in gold serif lettering.">
         <div>
           <ul class="readout">
             <li>System online <span class="ok">OK</span></li>
             <li>Michel &amp; the Mainframe</li>
           </ul>
-          <h1>NEON</h1>
+          <h1>LUX</h1>
           <ul class="readout">
-            <li>Status: out now</li>
-            <li>19 tracks &middot; 1 hr 12 min</li>
+            <li>The Remixes &middot; new album</li>
+            <li>Status: out now &middot; 18 Dec</li>
+            <li>17 tracks &middot; 1 hr 14 min</li>
           </ul>
           <div class="actions">
-            <a class="btn primary" href="https://open.spotify.com/album/36tBEu46WJkcC4gxXbEwFc" target="_blank" rel="noopener">Listen on Spotify</a>
-            <a class="btn ghost" href="https://music.youtube.com/playlist?list=OLAK5uy_nJcn3ggfslGdmwTOqHDvkc3R3x-OR-yis" target="_blank" rel="noopener">YouTube Music</a>
+            <a class="btn primary" href="https://open.spotify.com/album/0srLmbNBK7uahMOYyblmqc" target="_blank" rel="noopener">Listen on Spotify</a>
+            <a class="btn ghost" href="https://music.apple.com/au/album/lux-the-remixes/6846441992" target="_blank" rel="noopener">Apple Music</a>
+            <a class="btn ghost" href="https://music.amazon.com.au/artists/B0HLR3MSY9" target="_blank" rel="noopener">Amazon Music</a>
           </div>
-          <p class="note">Also on other streaming services.</p>
+          <p class="note">Also on YouTube Music, Tidal and other streaming services.</p>
+        </div>
+      </section>
+
+      <!-- 2a. Also out -->
+      <section class="singles" id="also-out" aria-labelledby="also-h">
+        <h2 id="also-h">Also out</h2>
+        <div class="sgrid">
+
+          <article class="single">
+            <img src="glow.jpg" width="1024" height="1024" loading="lazy" alt="GLOW cover: Zeta Vera in gold, light streaking around her face, the title GLOW in gold serif lettering.">
+            <div class="info">
+              <p class="status">Out now &middot; 11 Dec</p>
+              <p class="title">GLOW <small>6-track EP</small></p>
+              <a class="btn primary" href="https://open.spotify.com/album/0B2jqrDdkdl5Jc0Yqn0mq6" target="_blank" rel="noopener">Listen on Spotify</a>
+            </div>
+          </article>
+
+          <article class="single">
+            <img src="mashup.jpg" width="900" height="900" loading="lazy" alt="Ethereal x This is the Rhythm we Came to Save cover: a beam of golden light rising from wrecked machines, with spirit figures in blue and red.">
+            <div class="info">
+              <p class="status">Out now &middot; 13 Dec</p>
+              <p class="title">Ethereal x This is the Rhythm we Came to Save <small>(Mashup)</small></p>
+              <a class="btn primary" href="https://open.spotify.com/album/7uw3MvgPG2fqDL2fVHOZKH" target="_blank" rel="noopener">Listen on Spotify</a>
+            </div>
+          </article>
+
+          <article class="single">
+            <img src="cover.jpg" width="1200" height="1200" loading="lazy" alt="NEON album cover: Zeta Vera's face in violet and gold circuitry.">
+            <div class="info">
+              <p class="status">Debut album</p>
+              <p class="title">NEON <small>19 tracks</small></p>
+              <a class="btn primary" href="https://open.spotify.com/album/4EQ1H8mYvJ4MahwAIo0FSj" target="_blank" rel="noopener">Listen on Spotify</a>
+            </div>
+          </article>
+
         </div>
       </section>
 
@@ -220,12 +263,39 @@
         <h2 id="singles-h">Singles</h2>
         <div class="sgrid">
 
-          <article class="single incoming">
-            <div class="redacted" role="img" aria-label="Cover under wraps until Monday 2 November">Cover<br>reveal<br>Mon 2 Nov</div>
+          <article class="single">
+            <img src="hello.jpg" width="1024" height="1024" loading="lazy" alt="Did I Say Hello? cover: a long-haired woman waving over her shoulder on a gold and pink hexagon floor.">
             <div class="info">
-              <p class="status">Incoming &middot; Fri 6 Nov</p>
-              <p class="title">Floating Above the Dancefloor</p>
-              <a class="btn ghost" href="https://open.spotify.com/artist/0VzRoVDcHXj6UuzHo2DjLT" target="_blank" rel="noopener">Follow on Spotify</a>
+              <p class="status">Out now &middot; 27 Nov</p>
+              <p class="title">Did I Say Hello? <small>(Michel's One Hot Summer Remix)</small></p>
+              <a class="btn primary" href="https://open.spotify.com/album/0TKJV3EOIcQ3Ur4JsP9QXj" target="_blank" rel="noopener">Listen on Spotify</a>
+            </div>
+          </article>
+
+          <article class="single">
+            <img src="lostsoul.jpg" width="1024" height="1024" loading="lazy" alt="Lost Soul Ibiza (Michel's Totally Lost Remix) cover: a woman with arms raised in neon light above a city at sunset.">
+            <div class="info">
+              <p class="status">Out now &middot; 20 Nov</p>
+              <p class="title">Lost Soul Ibiza <small>(Michel's Totally Lost Remix)</small></p>
+              <a class="btn primary" href="https://open.spotify.com/album/5TPhPU5O3c0Eplrrsu3y75" target="_blank" rel="noopener">Listen on Spotify</a>
+            </div>
+          </article>
+
+          <article class="single">
+            <img src="spinitback.jpg" width="1024" height="1024" loading="lazy" alt="Spin it Back (Michel's After Hours Remix) cover: a black vinyl record with a yellow label on hot pink.">
+            <div class="info">
+              <p class="status">Out now</p>
+              <p class="title">Spin it Back <small>(Michel's After Hours Remix)</small><br><span class="chart">Groover Charts #16 &middot; Aus/NZ</span></p>
+              <a class="btn primary" href="https://open.spotify.com/album/5v7Hb0juPa9JAntY6HTXmy" target="_blank" rel="noopener">Listen on Spotify</a>
+            </div>
+          </article>
+
+          <article class="single">
+            <img src="floating.jpg" width="1024" height="1024" loading="lazy" alt="Floating Above the Dancefloor cover: a long-haired woman floating backwards, arms outstretched, above a neon cyan and violet hexagon dancefloor.">
+            <div class="info">
+              <p class="status">Out now</p>
+              <p class="title">Floating Above the Dancefloor <small>(Zeta Vera's Ibiza Summer Remix)</small></p>
+              <a class="btn primary" href="https://open.spotify.com/album/13XIwsr9iuOYHnqkBuS8xj" target="_blank" rel="noopener">Listen on Spotify</a>
             </div>
           </article>
 
@@ -234,7 +304,7 @@
             <div class="info">
               <p class="status">Out now</p>
               <p class="title">Spark in the Grid</p>
-              <a class="btn primary" href="https://open.spotify.com/track/1k4noQn7S4oeTor28ZgUej" target="_blank" rel="noopener">Listen on Spotify</a>
+              <a class="btn primary" href="https://open.spotify.com/album/6ZrQvZ62PqswBmWjnQtN7G" target="_blank" rel="noopener">Listen on Spotify</a>
             </div>
           </article>
 
@@ -242,7 +312,7 @@
             <img src="hook.jpg" width="1024" height="1024" loading="lazy" alt="Feel the Hook (Michel's Remix) cover: a fish hook resting on a spinning record in a server room.">
             <div class="info">
               <p class="status">Out now</p>
-              <p class="title">Feel the Hook <small>(Michel's Remix)</small></p>
+              <p class="title">Feel the Hook <small>(Michel's Remix)</small><br><span class="chart">Groover Charts #53 &middot; Aus/NZ</span></p>
               <a class="btn primary" href="https://open.spotify.com/album/7Gf5SWuVEKmi0KWDw8j4xp" target="_blank" rel="noopener">Listen on Spotify</a>
             </div>
           </article>
@@ -254,7 +324,7 @@
         <section class="panel" aria-labelledby="about">
           <h2 id="about">About</h2>
           <p>One human with ideas, conducting an orchestra of machines.</p>
-          <p>Michel writes the dreams; the Mainframe does the heavy lifting, and most of the singing. NEON is an album of dance music made with AI, most of the lyrics included, and zero pretending otherwise.</p>
+          <p>Michel writes the dreams; the Mainframe does the heavy lifting, and most of the singing. Zeta Vera is the act's voice and muse. Every release here is dance music made with AI, most of the lyrics included, and zero pretending otherwise.</p>
           <p class="tag">Powered by rural Victorian electricity.</p>
         </section>
 
@@ -263,10 +333,11 @@
           <ul class="links">
             <li><span>Email</span><a href="mailto:michelandthemainframe@gmail.com">michelandthemainframe@gmail.com</a></li>
             <li><span>Spotify</span><a href="https://open.spotify.com/artist/0VzRoVDcHXj6UuzHo2DjLT" target="_blank" rel="noopener">Michel &amp; the Mainframe</a></li>
-            <li><span>YouTube Music</span><a href="https://music.youtube.com/playlist?list=OLAK5uy_nJcn3ggfslGdmwTOqHDvkc3R3x-OR-yis" target="_blank" rel="noopener">NEON, the album</a></li>
+            <li><span>Apple Music</span><a href="https://music.apple.com/au/artist/michel-the-mainframe/6818258368" target="_blank" rel="noopener">Michel &amp; the Mainframe</a></li>
+            <li><span>Amazon Music</span><a href="https://music.amazon.com.au/artists/B0HLR3MSY9" target="_blank" rel="noopener">Michel &amp; the Mainframe</a></li>
             <li><span>YouTube</span><a href="https://www.youtube.com/@MichelAndTheMainframe" target="_blank" rel="noopener">@MichelAndTheMainframe</a></li>
             <li><span>TikTok</span><a href="https://www.tiktok.com/@michelandthemainframe" target="_blank" rel="noopener">@michelandthemainframe</a></li>
-            <li><span>Suno</span><a href="https://suno.com/@michelandthemainframe" target="_blank" rel="noopener">@michelthemainframe</a></li>
+            <li><span>Suno</span><a href="https://suno.com/@michelandthemainframe" target="_blank" rel="noopener">@michelandthemainframe</a></li>
           </ul>
         </section>
       </div>
